@@ -1,10 +1,10 @@
 {
   "model": "Q400AS-MT",
   "board": "devkit4827",
-  "version": "0.9.5",
-  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q400as-mt-v0.9.5/devkit4827-0.9.5.bin",
-  "size": 2400384,
-  "sha256": "a82180ee0879fa6ef09b16f5633e2bbe6f02dcf8046a80c3294572b966c3763e",
-  "notes": "V2a: resolucao do pH, criterio de estabilidade no CSV, SHA-256 nas exportacoes",
+  "version": "0.9.6",
+  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q400as-mt-v0.9.6/devkit4827-0.9.6.bin",
+  "size": 2400320,
+  "sha256": "5d190ea40d8114bd3a0ce5981b8623ce60267fa26084f781814b62a9eeb10c4c",
+  "notes": "Teste de atualizacao (mesmo conteudo da 0.9.5)",
   "date": "2026-11-30"
 }
