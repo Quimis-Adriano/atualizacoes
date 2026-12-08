@@ -1,0 +1,11 @@
+{
+  "model": "Q498N4",
+  "board": "q498n4",
+  "version": "1.0.1",
+  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.1/q498n4-1.0.1.bin",
+  "size": 1105584,
+  "sha256": "d7fcfb1beff432f57fb8ef31c459986b7fe06f59d3aa820383f88a1bfff35121",
+  "notes": "Painel web responsivo com relatorio editavel; tema claro/escuro em Configuracoes; logo QUI",
+  "date": "2026-12-08",
+  "sig": "MEUCIQDWNHa68BHzk3p5ftdyIuBPrTd3pk/j/DIsbv/eZOStogIgPxFczpLmnOeCSWzRYpV9GzmsseAWLHUFPJi8nyDl9GM="
+}
