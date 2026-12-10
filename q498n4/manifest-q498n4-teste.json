@@ -1,0 +1,11 @@
+{
+  "model": "Q498N4",
+  "board": "q498n4",
+  "version": "1.0.14",
+  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.14/q498n4-1.0.14.bin",
+  "size": 1214864,
+  "sha256": "bbbecdc3d9b29a1258ae3d62fb3e790e118769bae98b81fa8484573650951ed9",
+  "notes": "Idiomas PT/ES/EN e nova tela de configuracoes",
+  "date": "2026-12-10",
+  "sig": "MEUCIH1RlRMVbbjC7K7IlYrt7ui+kjElMh3pMVxQzlNTHsT8AiEAg9pK72X5BaUmFhMzaYA9mMpd5JIvN0dEd6SJYi0CiH4="
+}
