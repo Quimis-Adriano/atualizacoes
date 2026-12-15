@@ -5,7 +5,7 @@
   "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.19/q498n4-1.0.19.bin",
   "size": 1245680,
   "sha256": "853b9c3af5b3789cd5a1aeca4624951fd1ae1348a8e50ed21d22d3f7ad6821b8",
-  "notes": "Aquecimento de 15 min pausa e continua se a chama reacender em ate 2 min; calibracao bloqu",
+  "notes": "Aquecimento de 15 min; calibracao so com chama; melhor curva do K e leitura do Ca",
   "date": "2026-12-15",
-  "sig": "MEUCIAgHVN61LU1/bboqGUqQgy9nChuoRHkj2jz09xACAD1sAiEAppIahyX4OxlAp8ALgBR7QeNhBf8GjOXq4d9V298nG7U="
+  "sig": "MEUCICNz2dEU5dmvRnkwW1BBPyyKywM81D6arX99AFucy4eZAiEA8P7QP2qc5hh1ELZCcWP36kNQWwxB6Pl7yVd7S/mY5Bw="
 }
