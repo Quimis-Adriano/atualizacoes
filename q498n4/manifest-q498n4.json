@@ -1,11 +1,11 @@
 {
   "model": "Q498N4",
   "board": "q498n4",
-  "version": "1.0.1",
-  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.1/q498n4-1.0.1.bin",
-  "size": 1105584,
-  "sha256": "d7fcfb1beff432f57fb8ef31c459986b7fe06f59d3aa820383f88a1bfff35121",
-  "notes": "Painel web responsivo com relatorio editavel; tema claro/escuro em Configuracoes; logo QUI",
-  "date": "2026-12-08",
-  "sig": "MEUCIQDWNHa68BHzk3p5ftdyIuBPrTd3pk/j/DIsbv/eZOStogIgPxFczpLmnOeCSWzRYpV9GzmsseAWLHUFPJi8nyDl9GM="
+  "version": "1.0.19",
+  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.19/q498n4-1.0.19.bin",
+  "size": 1245680,
+  "sha256": "853b9c3af5b3789cd5a1aeca4624951fd1ae1348a8e50ed21d22d3f7ad6821b8",
+  "notes": "Aquecimento de 15 min pausa e continua se a chama reacender em ate 2 min; calibracao bloqu",
+  "date": "2026-12-15",
+  "sig": "MEUCIAgHVN61LU1/bboqGUqQgy9nChuoRHkj2jz09xACAD1sAiEAppIahyX4OxlAp8ALgBR7QeNhBf8GjOXq4d9V298nG7U="
 }
