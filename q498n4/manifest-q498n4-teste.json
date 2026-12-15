@@ -1,11 +1,11 @@
 {
   "model": "Q498N4",
   "board": "q498n4",
-  "version": "1.0.18",
-  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.18/q498n4-1.0.18.bin",
-  "size": 1245040,
-  "sha256": "019fa3ef8f774d839b20cf26b2b59b87cef86012e3961fd6259d79506832af6b",
-  "notes": "Aquecimento de 15 min da chama; calibracao bloqueada sem chama; zero mais exigente; curva ",
+  "version": "1.0.19",
+  "url": "https://github.com/Quimis-Adriano/atualizacoes/releases/download/q498n4-v1.0.19/q498n4-1.0.19.bin",
+  "size": 1245680,
+  "sha256": "853b9c3af5b3789cd5a1aeca4624951fd1ae1348a8e50ed21d22d3f7ad6821b8",
+  "notes": "Aquecimento de 15 min pausa e continua se a chama reacender em ate 2 min; calibracao bloqu",
   "date": "2026-12-15",
-  "sig": "MEUCIQDZRkak3xHTmp15MuQTmK8Vq6Wo7OZGgn3w8tt9M04a5QIgPDPP3PAtlvEQxyiOgQucMWJotaonpAAG4y22CNQUvlw="
+  "sig": "MEUCIQC1SpZLIBScaN8ooFahg4J31k9ZP5XKibVdjCHqJXjTlAIgTiimKrVGkYU63pINp9T2Kq3C4BkKFOz5K+fXBzZr8BY="
 }
